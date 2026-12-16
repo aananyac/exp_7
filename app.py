@@ -1,4 +1,5 @@
 def calculate(a, b):
 return a + b
 
-print(calculate(10, 5))
+
+print("addition "+calculate(10, 5))
